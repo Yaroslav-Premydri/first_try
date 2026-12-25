@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>PixelForge</title>
+  <link rel="stylesheet" href="style_index.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">PixelForge</a>
+      <nav class="nav">
+        <a href="#gallery">Работы</a>
+        <a href="edit.html">Холст</a>
+      </nav>
+      <a href="edit.html" class="btn btn-mint">Открыть редактор</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="tag">PIXEL ART STUDIO</span>
+        <h1>Рисуй по клеточкам прямо в браузере</h1>
+        <p>Простой инструмент для создания пиксельных иллюстраций, иконок и персонажей.</p>
+        <div class="hero-buttons">
+          <a href="edit.html" class="btn btn-mint">Начать рисовать</a>
+          <a href="#gallery" class="btn btn-dark">Смотреть галерею</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+      <div class="container">
+        <h2 class="section-title">Примеры работ</h2>
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <div class="preview-box box-purple">
+              <img src="https://the-pixel.art/img/easy-pixel-art-ideas/cover.png" alt="Персонаж">
+            </div>
+            <div class="item-caption">
+              <h3>Персонаж 473014</h3>
+              <p>Базовая палитра</p>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="preview-box box-blue">
+              <img src="https://www.shutterstock.com/image-vector/pixel-art-sword-icon-silver-260nw-2651106819.jpg" alt="Иконка">
+            </div>
+            <div class="item-caption">
+              <h3>Иконка меча</h3>
+              <p>Контрастный стиль</p>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="preview-box box-green">
+              <img src="https://minecraft.wiki/images/Grass_Block_JE7_BE6.png?2bd37" alt="Блок">
+            </div>
+            <div class="item-caption">
+              <h3>Блок земли</h3>
+              <p>Текстура для уровня</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>PixelForge — 2026</span>
+      <div class="footer-actions">
+        <button type="button" id="complaintBtn" class="btn-complaint">Отправить жалобу</button>
+        <a href="edit.html">Перейти к холсту</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const complaintBtn = document.getElementById('complaintBtn');
+    let jumpLeft = true;
+
+    complaintBtn.addEventListener('mouseenter', function () {
+      const shift = jumpLeft ? -180 : 120;
+      complaintBtn.style.transform = `translateX(${shift}px)`;
+      jumpLeft = !jumpLeft;
+    });
+  </script>
+
+
+</body>
+</html>
